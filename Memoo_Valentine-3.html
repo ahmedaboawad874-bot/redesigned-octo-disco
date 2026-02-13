@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Memoo ♥️🎀</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff5f9e, #ffc1d9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Tahoma', sans-serif;
+            overflow: hidden;
+            direction: rtl;
+        }
+        .card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+            max-width: 420px;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 2s ease;
+        }
+        h1 {
+            color: #ff3d7f;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        .name {
+            font-size: 22px;
+            color: #ff5f9e;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #444;
+            font-size: 17px;
+            line-height: 1.9;
+            white-space: pre-line;
+        }
+        button {
+            margin-top: 25px;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 40px;
+            background: #ff3d7f;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #e02f6f;
+            transform: scale(1.07);
+        }
+        .heart {
+            position: absolute;
+            bottom: -30px;
+            font-size: 22px;
+            animation: floatUp 6s linear infinite;
+            opacity: 0.8;
+        }
+        @keyframes floatUp {
+            from { transform: translateY(0); opacity: 1; }
+            to { transform: translateY(-900px); opacity: 0; }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    
+        .poem {
+            margin-top: 25px;
+            animation: fadeIn 3s ease;
+        }
+        .poem-text {
+            font-size: 16px;
+            color: #555;
+            line-height: 2;
+            margin: 20px 0;
+        }
+        .signature {
+            margin-top: 15px;
+            font-size: 15px;
+            color: #777;
+        }
+        .date {
+            display: block;
+            margin-top: 5px;
+            font-size: 14px;
+            color: #999;
+        }
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #ff5f9e, transparent);
+        }
+
+</style>
+</head>
+<body>
+
+<div id="lockScreen" style="
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:linear-gradient(135deg,#ff5f9e,#ffc1d9);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+font-family:Tahoma;
+">
+  <div style="background:white;padding:35px;border-radius:25px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.25);">
+    <h2 style="color:#ff3d7f;margin-bottom:15px;">🔒 Secret Love</h2>
+    <p style="color:#555;margin-bottom:15px;">اكتبي الباسورد عشان تفتحي الرسالة 💖</p>
+    <input id="passInput" type="password" placeholder="Password"
+      style="padding:10px 15px;border-radius:20px;border:1px solid #ccc;font-size:16px;text-align:center;">
+    <br><br>
+    <button onclick="checkPass()" style="padding:10px 25px;border:none;border-radius:25px;background:#ff3d7f;color:white;font-size:16px;cursor:pointer;">
+      فتح ❤️
+    </button>
+    <p id="error" style="color:red;margin-top:10px;display:none;">الباسورد غلط 🥺</p>
+  </div>
+</div>
+
+<script>
+function checkPass(){
+  const pass = document.getElementById("passInput").value;
+  if(pass === "8122007"){
+    document.getElementById("lockScreen").style.display = "none";
+  } else {
+    document.getElementById("error").style.display = "block";
+  }
+}
+</script>
+
+
+<div class="card">
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <div class="name">Memoo ♥️🎀</div>
+    <p>
+يا أجمل حاجة حصلتلي في الدنيا دي
+
+من أول يوم شوفتك فيه وأنا حبيتك
+حبيتك من كل قلبي
+كل عيد حب واحنا ديما سوا...
+كل لحظة بقضيها معاكي بتبقى ذكرى محفورة في قلبي ومش هنساها أبداً
+
+عارف إن الكلام مهما كان مش هيوصف حبي ليكي
+بحبك
+وبتمني نكمل مع بعض لباقي حياتنا..
+    </p>
+    <button onclick="showLove()">دوسي هنا 💖</button>
+
+    <div class="poem">
+        <hr>
+        <p class="poem-text">
+        “إِنّي أُحِبُّكِ لا لِشَيْءٍ سِوى<br>
+        أَنَّ القَلْبَ عِنْدَكِ يَسْتَقيم<br><br>
+        فَإِنْ ضاقَ الدَّرْبُ يَوْمًا عَلَيَّ<br>
+        كانَتْ عَيْناكِ أَقْرَبَ نَعيم”
+        </p>
+        <div class="signature">
+            من قلب بيحبك بجد<br>
+            أحمد عوض<br>
+            <span class="date">11 Dec 2025</span>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(createHeart, 280);
+
+function showLove() {
+    alert("بحبك يا Memoo ♥️🎀");
+}
+</script>
+
+
+<audio autoplay loop>
+    <source src="_omnipresent___٢٠٢٤-٠٦-١٥-٠٣-١٦-٤٦_1718410606358.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
